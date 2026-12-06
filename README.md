@@ -84,7 +84,7 @@ RealtimeCallingModule.forRootAsync({
 **Write-ups:** *What a Video Call Backend Actually Does* (Medium)
 
 ---
-## Tech Stack## Tech Stack
+## Tech Stack
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
